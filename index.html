@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Todo List</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">
+                    <i class="fas fa-tasks"></i>
+                    My Tasks
+                    <span id="todoCounter" class="counter-badge" title="Unfinished / Total">0/0</span>
+                </h1>
+            </div>
+        </header>
+
+        <div class="add-todo-section">
+            <form class="add-todo-form" id="addTodoForm">
+                <div class="input-group">
+                    <input type="text" id="todoInput" placeholder="Add a new task..." required>
+                    <button type="submit" class="add-btn">
+                        <i class="fas fa-plus"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+
+
+        <div class="todo-list-container">
+            <ul class="todo-list" id="todoList">
+            
+            </ul>
+            <div class="empty-state" id="emptyState">
+                <i class="fas fa-clipboard-list"></i>
+                <p>No tasks yet. Add one above!</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
